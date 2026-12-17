@@ -1,0 +1,12 @@
+
+===NEW SCAN===
+Scan Date: 2026-12-15 16:41:08.809956
+Target: 127.0.0.1
+Port Range: 8000-8001
+Port: 8000
+Status: OPEN
+Service: HTTP-ALT
+Port: 8001
+Status: CLOSED
+Service: Unknown
+
